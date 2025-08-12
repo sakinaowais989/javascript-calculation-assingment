@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bag Collection</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: #333;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        #bag-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .bag-card {
+            background: white;
+            width: 280px;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .bag-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .bag-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+
+        .bag-card h3 {
+            margin: 10px;
+            font-size: 1.2em;
+        }
+
+        .bag-card p {
+            margin: 5px 10px;
+            color: #555;
+        }
+
+        .bag-card strong {
+            color: #000;
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Our Bag Collection</h1>
+    <p>Elegant designs with amazing discounts</p>
+</header>
+
+<div id="bag-list"></div>
+
+<footer>
+    <p>© 2025 Bag Store. All Rights Reserved.</p>
+</footer>
+<script src="app.js"></script>
+
+        
+          
+           
+
+
+       
